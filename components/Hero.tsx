@@ -3,7 +3,7 @@ import Link from "next/link";
 export const Hero = () => {
     return (
         <section id="home"
-                 className="pt-54 sm:pt-46 md:pt-32 mb-24 bg-background text-foreground transition-colors duration-200">
+                 className="pt-44 md:pt-32 mb-24 bg-background text-foreground transition-colors duration-200">
             <div className="max-w-6xl mx-auto px-4 grid grid-cols-1 gap-16 items-center overflow-auto md:mt-12">
                 <div>
 

@@ -61,7 +61,7 @@ export function ProjectDescription({description, title}: ProjectDescriptionProps
                               </span>
                             <button
                                 onClick={() => setIsOpen(false)}
-                                className="text-foreground hover:text-rose-600 hover:bg-rose-600/20 py-2 px-3 rounded-2xl transition-all duration-200 font-mono text-[7.5px] md:text-xs cursor-pointer"
+                                className="text-foreground hover:text-rose-600 hover:bg-rose-600/20 py-2 px-3 rounded-2xl transition-all duration-200 font-mono text-[7px] md:text-xs cursor-pointer"
                             >
                                 [ CLOSE ]
                             </button>

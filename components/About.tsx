@@ -4,7 +4,7 @@ export const About = () => {
             <div className="max-w-6xl mx-auto px-4">
                 <h3 className="text-lg sm:text-2xl md:text-3xl font-semibold mb-4">About Me</h3>
 
-                <p className="max-w-4xl text-sm md:text-base tracking-tight lg:text-lg font-medium text-neutral-600 leading-relaxed">
+                <p className="max-w-4xl text-[11px] sm:text-sm md:text-base tracking-tight lg:text-lg font-medium text-neutral-600 leading-relaxed">
                     I&#39;m a Full-Stack Web Developer with 3+ years of experience helping teams turn ideas into
                     scalable, production-ready web applications. I&#39;ve worked across the frontend, backend, and
                     databases to deliver features that are reliable, performant, and user-focused.

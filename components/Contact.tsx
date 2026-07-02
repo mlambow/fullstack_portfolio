@@ -80,7 +80,9 @@ export const Contact = () => {
                     <div className="flex lg:flex-col space-y-3 pt-6 text-sm font-mono">
                         <div className="flex flex-col">
                             <span
-                                className="text-[10px] uppercase text-muted-foreground tracking-wider">{"// secure_email"}</span>
+                                className="text-[8px] sm:text-[10px] uppercase text-muted-foreground tracking-wider">
+                                {"// secure_email"}
+                            </span>
                             <a href="mailto:wandile.mlambo@yahoo.com"
                                className="text-foreground hover:text-muted-foreground transition-colors mt-0.5">
                                 wandile.mlambo@yahoo.com
@@ -88,7 +90,7 @@ export const Contact = () => {
                         </div>
                         <div className="flex flex-col md:pt-2 ml-10 lg:ml-0">
                             <span
-                                className="text-[10px] uppercase text-muted-foreground tracking-wider"
+                                className="text-[8px] sm:text-[10px] uppercase text-muted-foreground tracking-wider"
                             >
                                 {"// network_nodes"}
                             </span>
