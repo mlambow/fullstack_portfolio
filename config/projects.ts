@@ -18,10 +18,10 @@ const portfolioProjects = [
     },
     {
         id: "p-03",
-        title: "Orion Cache Layer",
-        description: "A secondary, lightweight analytical middleware built to intercept high-volume web service pools and cache metrics directly into a sharded data container layout.",
-        tags: ["django", "postgres", "redis", "ci_cd"],
-        githubUrl: "https://github.com/yourusername/orion-cache",
+        title: "AI Resume Analyzer",
+        description: "An AI-powered career platform that helps job seekers analyze and improve their resumes against specific job descriptions. Built with Next.js, TypeScript, Tailwind CSS, Firebase/Firestore, and Google Gemini, featuring secure authentication, resume version management, AI-powered analysis, and a responsive dashboard.",
+        tags: ["react", "nextjs", "tailwind_css", "firebase/firestore", "appwrite", "gemini"],
+        githubUrl: "https://github.com/mlambow/ai-job-ready",
         liveUrl: "https://orion.yourdomain.com",
         isHot: false
     },

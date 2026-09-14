@@ -10,7 +10,7 @@ export const Contact = () => {
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
         setIsSubmitting(true);
-        setStatus('idle'); // Clear any previous statuses
+        setStatus('idle');
 
         try {
             const response = await fetch('/api/contact', {
