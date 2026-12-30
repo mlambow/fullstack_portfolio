@@ -1,4 +1,4 @@
-import {ProjectDescription} from "@/components/ProjectDescription";
+import ProjectDescription from "@/components/ProjectDescription";
 
 interface Project {
     id: string;
@@ -14,7 +14,7 @@ interface ProjectGridProps {
     projects: Project[];
 }
 
-export const Projects = ({projects}: ProjectGridProps) => {
+export default function Projects({projects}: ProjectGridProps) {
     return (
         <section id="projects" className="max-w-6xl mx-auto px-4 py-6">
             {/* Structural Header with stark contrast */}

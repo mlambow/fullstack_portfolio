@@ -1,15 +1,15 @@
 import Link from "next/link";
 
-export const Hero = () => {
+export default function Hero() {
     return (
         <section id="home"
-                 className="pt-44 md:pt-32 mb-24 bg-background text-foreground transition-colors duration-200">
-            <div className="max-w-6xl mx-auto px-4 grid grid-cols-1 gap-16 items-center overflow-auto md:mt-12">
+                 className="pt-44 md:pt-28 mb-24 bg-background text-foreground transition-colors duration-200">
+            <div className="max-w-6xl mx-auto px-4 grid grid-cols-1 gap-16 items-center overflow-auto md:mt-6">
                 <div>
 
                     {/* THE SINGLE ACCENT HIGHLIGHT: Used exactly once to signal intent cleanly */}
                     <div
-                        className="inline-flex items-center gap-2 mb-6 text-[8px] sm:text-[10px] md:text-xs font-mono tracking-widest uppercase text-muted-foreground">
+                        className="inline-flex items-center gap-2 mb-4 text-[8px] sm:text-[10px] md:text-xs font-mono tracking-widest uppercase text-muted-foreground">
                         <span className="relative flex h-2 w-2">
                             <span
                                 className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
@@ -27,20 +27,21 @@ export const Hero = () => {
                     </h2>
 
                     <p className="text-xs sm:text-sm md:text-base lg:text-lg text-foreground/70 max-w-xl mb-4 font-light leading-relaxed tracking-wide">
-                        3+ years of experience developing production-ready applications using React, FastAPI, and
-                        Django.
-                        Comfortable across frontend, backend, and databases — and continuously leveling up in DevOps &
-                        CI/CD.
+                        3+ years of experience developing production-ready applications using React, FastAPI, ASP.Net
+                        and Django. Comfortable across frontend, backend, and databases — and continuously leveling up
+                        in DevOps & CI/CD.
                     </p>
 
                     {/* MINIMALIST LOWERCASE TAG ARRAY */}
                     <div
-                        className="flex w-full flex-wrap justify-start gap-x-4 gap-y-2 mb-6 text-[9px] sm:text-xs lg:text-sm font-mono text-muted-foreground/80">
+                        className="flex max-w-3xl flex-wrap justify-start gap-x-4 gap-y-2 mb-6 text-[9px] sm:text-xs lg:text-sm font-mono text-muted-foreground/80">
                         <span>[python]</span>
+                        <span>[C#]</span>
                         <span>[javascript]</span>
                         <span>[react]</span>
                         <span>[fastapi]</span>
                         <span>[django]</span>
+                        <span>[asp.net]</span>
                         <span>[tailwind_css]</span>
                         <span>[css & bootstrap]</span>
                         <span>[mongodb]</span>
@@ -68,7 +69,6 @@ export const Hero = () => {
                             </span>
                         </Link>
                     </div>
-
                 </div>
             </div>
         </section>

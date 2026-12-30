@@ -7,7 +7,7 @@ interface ProjectDescriptionProps {
     title: string;
 }
 
-export function ProjectDescription({description, title}: ProjectDescriptionProps) {
+export default function ProjectDescription({description, title}: ProjectDescriptionProps) {
     const [isClamped, setIsClamped] = useState(false);
     const [isOpen, setIsOpen] = useState(false);
     const textRef = useRef<HTMLParagraphElement>(null);

@@ -1,7 +1,7 @@
 import SkillSection from "@/components/SkillSection";
 import skills from "@/config/skills";
 
-export const Skills = () => {
+export default function Skills() {
     return (
         <section id="skills" className="pt-1.5 lg:pt-3 md:-mt-14 lg:mt-0 pb-12 transition-colors duration-200">
             <div className="max-w-6xl mx-auto px-4">

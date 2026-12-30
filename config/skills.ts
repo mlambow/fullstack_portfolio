@@ -27,9 +27,11 @@ const skills = [
         items: [
             {
                 label: "Python",
+                tag: "[FastAPI]",
             },
             {
-                label: "FastAPI",
+                label: "C#",
+                tag: "[ASP.Net]",
             },
             {
                 label: "Django Framework",

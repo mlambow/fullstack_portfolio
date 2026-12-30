@@ -2,7 +2,7 @@
 
 import React, {useState} from 'react';
 
-export const Contact = () => {
+export default function Contact() {
     const [formData, setFormData] = useState({name: '', email: '', message: ''});
     const [isSubmitting, setIsSubmitting] = useState(false);
     const [status, setStatus] = useState<'idle' | 'success' | 'error'>('idle');

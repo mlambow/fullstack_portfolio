@@ -13,7 +13,7 @@ const links = [
     {label: "Contact", href: "#contact", id: "contact", icon: LucideMail},
 ]
 
-export const Header = () => {
+export default function Header() {
     const activeSection = useActiveSection()
     const [isOpen, setIsOpen] = React.useState(false)
 
@@ -32,7 +32,7 @@ export const Header = () => {
                             key={id}
                             href={href}
                             className={cn(
-                                "text-neutral-500 transition-colors duration-150 font-medium",
+                                "text-neutral-500 transition-colors duration-150 font-medium hover:text-neutral-900",
                                 activeSection === id ?
                                     "text-neutral-900 font-semibold" : ""
                             )}
